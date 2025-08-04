@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mark Lunel Pacaldo | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: white;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0f172a;
+      padding: 20px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 24px;
+      color: #22d3ee;
+    }
+
+    .nav-links a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #94a3b8;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #22d3ee;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 50px;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      color: #22d3ee;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      color: #cbd5e1;
+    }
+
+    .hero img {
+      border-radius: 20px;
+      max-width: 350px;
+    }
+
+    .btn-talk {
+      padding: 12px 30px;
+      background-color: #22d3ee;
+      color: #0f172a;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .social-icons {
+      margin-top: 20px;
+    }
+
+    .social-icons a {
+      margin-right: 10px;
+    }
+
+    .services {
+      padding: 60px 50px;
+    }
+
+    .services h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .service-cards {
+      display: flex;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #1e293b;
+      padding: 30px;
+      border-radius: 12px;
+      flex: 1;
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #22d3ee;
+    }
+
+    .card p {
+      color: #94a3b8;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Portfolio</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm <span style="color: #22d3ee;">Mark Lunel Pacaldo</span></h1>
+      <h3><h3>IT Student & Aspiring System Analyst</h3>
+     <p>Curious about how systems operate behind the scenes, I strive to design efficient and scalable solutions. With hands-on experience in HTML, CSS, MySQL, Java, and PHP, I aim to bridge the gap between technical requirements and real user needs through smart and well-structured system analysis.</p>
+      <button class="btn-talk">Let's Talk</button>
+
+      <div class="social-icons">
+        <a href="mailto:pacaldo@gmail.com"><img src="https://img.icons8.com/ios-filled/25/ffffff/gmail.png" alt="Gmail"></a>
+        <a href="https://github.com/pacaldo" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="25"></a>
+        <a href="https://www.facebook.com/markpacaldo" target="_blank"><img src="https://img.icons8.com/ios-filled/25/ffffff/facebook-new.png" alt="Facebook"></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/25/ffffff/linkedin.png" alt="LinkedIn"></a>
+      </div>
+    </div>
+
+    <img src="mak.jpg" alt="Mark's Photo">
+  </section>
+
+  <section class="services">
+    <h2>My Services</h2>
+    <div class="service-cards">
+      <div class="card">
+        <img src="https://img.icons8.com/fluency-systems-filled/48/22d3ee/source-code.png"/>
+        <h3>Web Development</h3>
+        <p>Building responsive and modern websites using HTML, CSS, JavaScript, and backend tools.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/ios-filled/48/22d3ee/database.png"/>
+        <h3>Database Management</h3>
+        <p>Experienced with MySQL for designing and maintaining clean, scalable databases.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/ios-filled/48/22d3ee/code.png"/>
+        <h3>Java Development</h3>
+        <p>Java programming for simple desktop applications, wallet systems, and backend logic.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
